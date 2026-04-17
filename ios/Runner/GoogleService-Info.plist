@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>913399418731-6dfoun3mluol56n1jsr5g10hkb64998f.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.913399418731-6dfoun3mluol56n1jsr5g10hkb64998f</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>913399418731-53jc4l2gc2il5ot16bjusidtdslg5ai2.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyBb-a8aEX85TMMIx-kznH7IB-Q_s7zZYQs</string>
+	<key>GCM_SENDER_ID</key>
+	<string>913399418731</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.beltechnologies.bos</string>
+	<key>PROJECT_ID</key>
+	<string>backupfor-homestate-das-2c5tpr</string>
+	<key>STORAGE_BUCKET</key>
+	<string>backupfor-homestate-das-2c5tpr.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:913399418731:ios:ade105d5c39b573c8ac62e</string>
+</dict>
+</plist>

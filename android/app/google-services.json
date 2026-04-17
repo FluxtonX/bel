@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "913399418731",
+    "project_id": "backupfor-homestate-das-2c5tpr",
+    "storage_bucket": "backupfor-homestate-das-2c5tpr.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:913399418731:android:acb2b558295196d38ac62e",
+        "android_client_info": {
+          "package_name": "com.beltechnologies.bos"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "913399418731-53jc4l2gc2il5ot16bjusidtdslg5ai2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.beltechnologies.bos",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "913399418731-qhtbnd4msi87sepkhavpeel52602eeom.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCigQWWOqQjfs_Wx0WNdHDUNKhKQ3LPnUM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "913399418731-qhtbnd4msi87sepkhavpeel52602eeom.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "913399418731-6dfoun3mluol56n1jsr5g10hkb64998f.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.beltechnologies.bos"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
